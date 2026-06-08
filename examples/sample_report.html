@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modbus Register Explorer Report</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 2rem; line-height: 1.5; }
+    header { border-bottom: 1px solid #8884; margin-bottom: 1.5rem; padding-bottom: 1rem; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+    th, td { border: 1px solid #8884; padding: 0.45rem 0.55rem; vertical-align: top; }
+    th { text-align: left; background: #8882; }
+    .status { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .panel { border: 1px solid #8884; border-radius: 6px; padding: 0.75rem 1rem; min-width: 18rem; }
+    code { background: #8882; padding: 0.1rem 0.25rem; border-radius: 4px; }
+    .muted { opacity: 0.75; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Modbus Register Explorer Report</h1>
+    <p class="muted">Generated 2026-06-06T09:00:00+00:00</p>
+    <p><code>192.0.2.10:502</code>,
+      unit <code>1</code>,
+      area <code>holding</code>,
+      range <code>40000..40011</code></p>
+  </header>
+  <section class="status">
+    <div class="panel"><strong>Warnings</strong><br>
+      <span>None</span>
+    </div>
+    <div class="panel"><strong>Errors</strong><br>
+      <span>None</span>
+    </div>
+  </section>
+  <section class="panel">
+    <strong>Safety</strong>
+    <ul>
+      <li>Mode: read-only Modbus TCP register reads.</li>
+      <li>No write operations are implemented or performed.</li>
+      <li>Use only on authorized networks and devices.</li>
+    </ul>
+  </section>
+  <h2>Inferred Registers</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Address</th><th>Values</th><th>Best candidate</th>
+        <th>Confidence</th><th>Preview</th><th>Active bits</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr>
+        <td>40000</td><td>1234 1235</td><td>uint16</td>
+        <td>0.74</td><td>1234, 1235</td><td>0, 1, 4, 6, 7, 10</td>
+      </tr>
+      
+      <tr>
+        <td>40001</td><td>65530 65531</td><td>int16</td>
+        <td>0.78</td><td>-6, -5</td><td>0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15</td>
+      </tr>
+      
+      <tr>
+        <td>40002</td><td>16825 16825</td><td>float32/ABCD</td>
+        <td>0.87</td><td>23.125, 23.125</td><td>0, 3, 4, 5, 7, 8, 14</td>
+      </tr>
+      
+      <tr>
+        <td>40010</td><td>5 5</td><td>bit_flags</td>
+        <td>0.66</td><td>bit0, bit2</td><td>0, 2</td>
+      </tr>
+      
+    </tbody>
+  </table>
+  <p class="muted">Inference results are candidates for engineering review, not proof of device semantics.</p>
+</body>
+</html>

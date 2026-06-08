@@ -1,0 +1,5 @@
+address,values,best_type,confidence,width,byte_order,preview,bit_flags,evidence
+40000,"1234 1235",uint16,0.74,1,,"1234, 1235","0 1 4 6 7 10","all samples fit unsigned 16-bit range | single-register interpretation"
+40001,"65530 65531",int16,0.78,1,,"-6, -5","0 1 3 4 5 6 7 8 9 10 11 12 13 14 15","register can be interpreted as signed 16-bit | values above 32767 suggest negative signed values"
+40002,"16825 16825",float32,0.87,2,ABCD,"23.125, 23.125","0 3 4 5 7 8 14","two-register IEEE-754 float candidate | decoded with byte/word order ABCD | finite, human-scale values score higher"
+40010,"5 5",bit_flags,0.66,1,,"bit0, bit2","0 2","2 bit position(s) observed high | low cardinality values are common for packed flags"

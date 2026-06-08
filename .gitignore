@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local config and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Generated scan artifacts
+scan-output/
+reports/
+*.log
+
+# Added by GitHub One-Click Uploader
+*.pfx
+*.p12
+id_rsa
+id_dsa
+credentials.json
+token.json
+node_modules/
+bin/
+obj/
+artifacts/
+*.bak
+*.bak_*
+latest.tsv
+daily-snapshots.tsv
+snapshots.csv
+cleanup-log.txt
+startup-log.txt
